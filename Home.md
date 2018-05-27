@@ -6,3 +6,7 @@
 > eclipse 라인 복사 단축키 : 윈 - ctrl+ alt + 아래/위 화살표 키 , 맥 - cmd + alt + 아래/위 화살표 키
 
 > eclipse 라인 이동 단축키 : 윈/맥 - alt + 아래 /위 화살표키 
+
+* 4,5단 출력
+
+> eclipse 주석 처리 : 윈 - ctrl + / , 맥 - cmd + /
